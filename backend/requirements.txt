@@ -1,0 +1,4 @@
+Django>=5.0,<5.2
+django-cors-headers>=4.3
+requests>=2.31
+gunicorn>=22.0
