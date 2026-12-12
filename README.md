@@ -4,6 +4,13 @@ React + Django app that generates 3 route options, samples weather at the truck'
 at every 10 / 25 / 50 miles, classifies risk with the load rules, recommends the best route, and shows
 everything on a map with a 0–48 h weather heatmap.
 
+## Live Demo
+
+- **Hosted app:** [Weather-Aware Truck Routing](https://truck-weather-routing-system.vercel.app/)
+- **Backend API health check:** [https://truck-weather-routing-system.onrender.com/api/health/](https://truck-weather-routing-system.onrender.com/api/health/)
+
+> The backend runs on Render's free plan, so the first request after a quiet period can take up to a minute while it wakes up.
+
 ## Screenshots
 
 ![Calm weather, low risk](docs/01-calm-weather-low-risk.png)
@@ -12,7 +19,9 @@ everything on a map with a 0–48 h weather heatmap.
 
 ![03-heavy-load-no-safe-route](docs/03-heavy-load-no-safe-route.png)
 
-![04-forecast-limit-warning](docs/04-forecast-limit-warning.png)
+![04-forecast-limit-warning](docs/04-forecast-limit-warning.png)git add README.md
+git commit -m "Add live demo links"
+git push
 
 ## Architecture
 
